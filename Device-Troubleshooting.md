@@ -10,7 +10,7 @@ This is a draft for a guide to help users troubleshoot issues connecting, sendin
 
 ## Message I send to my device don't arrive
 
-## The device can't seem to activate
+1. [Make sure your device is activated](#make-sure-your-device-is-activated)
 
 # Troubleshooting
 
