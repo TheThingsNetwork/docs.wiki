@@ -2,8 +2,16 @@ This is a draft for a guide to help users troubleshoot issues connecting, sendin
 
 ***
 
-# Messages my device sends don't arrive at my application
+# Issues
 
-# The device can't seem to activate
+## Messages my device sends don't arrive at my application
 
-# Message I send to my device don't arrive
+1. [Make sure your device is activated](#make-sure-your-device-is-activated)
+
+## Message I send to my device don't arrive
+
+## The device can't seem to activate
+
+# Troubleshooting
+
+## Make sure your device is activated
