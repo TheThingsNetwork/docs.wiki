@@ -1,5 +1,10 @@
 This is a draft for a guide to help users troubleshoot issues connecting, sending and receiving messages with The Things Network.
 
+More here:
+
+- https://github.com/TheThingsNetwork/ttn/issues/314#issuecomment-254434082
+- https://github.com/TheThingsNetwork/ttn/issues/314#issuecomment-254441052
+
 ***
 
 # Issues
